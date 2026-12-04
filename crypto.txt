@@ -1,1 +1,25 @@
-i dont have a normal card to accept money but if you have monero (XMR): 87VZe4m5ZycSgiz1hmX5CY6CtJbxKHQcEjdmjDiefm7LP8e8sCb12mAhgGdj93qc7KLpoqvfYWoSTYgUfCAmzTdnKVAagNx
+I'll do programming stuff fr, I know
+  - C, Javascript (vanilla and node.js) and Typescript the best
+  - a large knowledge on Teal/Lua, Python 3.12+ and Blockly / Scratch forks
+  - a decent bit of C++, C#, Kotlin and Java 8 + 25
+  - a decent knowledge of Haxe, and Objective-C
+extras I know that aren't that useful:
+  - HTML / XML
+  - YAML / TOML
+  - JSON(C/5)
+  - PowerShell
+  - bash
+  - GitHub workflows
+  - markdown
+  - Scratch / TurboWarp extensions (HEY I will make one for you just DM me, you will keep the code rights!!!!!!!)
+  - A decent bit of low level networkings and IPC
+stuff I am bad at:
+  - UX/UI design
+  - CSS
+stuff I can't do:
+  - MacOS / Darwin related stuff because I cannot test it
+  - GPU shaders / WebGL (I suck at this and am still learning)
+
+If you have questions ask me (on discord pls, username is yri5).
+
+I don't have a normal card to accept money but if you have Monero (XMR): 87VZe4m5ZycSgiz1hmX5CY6CtJbxKHQcEjdmjDiefm7LP8e8sCb12mAhgGdj93qc7KLpoqvfYWoSTYgUfCAmzTdnKVAagNx
